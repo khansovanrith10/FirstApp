@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:id="@+id/iconHome"
+    android:title="Home"
+    android:icon="@drawable/baseline_home_24"/>
+    <item
+        android:id="@+id/iconWallet"
+        android:title="Wallet"
+        android:icon="@drawable/outline_wallet_24"/>
+    <item
+        android:id="@+id/iconScan"
+        android:icon="@drawable/outline_qr_code_scanner_24"
+        android:title="Scan"/>
+    <item
+        android:id="@+id/iconGraph"
+        android:title="Dashboard"
+        android:icon="@drawable/outline_graphic_eq_24"/>
+    <item
+        android:id="@+id/iconProfile"
+        android:title="Profile"
+        android:icon="@drawable/outline_shield_person_24"/>
+</menu>
