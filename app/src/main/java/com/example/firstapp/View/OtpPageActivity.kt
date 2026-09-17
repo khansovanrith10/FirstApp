@@ -27,6 +27,25 @@ class OtpPageActivity : AppCompatActivity() {
             btn7.setOnClickListener {addDigi("7")}
             btn8.setOnClickListener {addDigi("8")}
             btn9.setOnClickListener {addDigi("9")}
+            btnClear.setOnClickListener { ClearOTp("") }
+        }
+
+    }
+    private fun ClearOTp(emptyValue:String){
+        viewBinding.apply {
+            when(currentIndex){
+                1->digi1.setText(emptyValue)
+                2->digi2.setText(emptyValue)
+                3->digi3.setText(emptyValue)
+                4->digi4.setText(emptyValue)
+                5->digi5.setText(emptyValue)
+
+            }
+            if(currentIndex>1){
+                currentIndex--
+            }
+
+
         }
     }
     private fun addDigi(digi:String){

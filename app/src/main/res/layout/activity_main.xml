@@ -22,15 +22,18 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <androidx.constraintlayout.widget.ConstraintLayout
+        <LinearLayout
+            android:orientation="vertical"
             android:layout_width="match_parent"
+            android:layout_gravity="center"
+            android:gravity="center"
             android:layout_height="match_parent">
 
             <ImageView
                 android:id="@+id/imageView"
                 android:layout_width="173dp"
                 android:layout_height="162dp"
-                android:layout_marginTop="48dp"
+                android:layout_marginBottom="100dp"
                 android:tint="@color/white"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -41,11 +44,12 @@
                 android:id="@+id/textView"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="32dp"
+                android:layout_marginBottom="100dp"
                 android:fontFamily="@font/amaranth"
                 android:text="Argumind Bank"
-                android:textSize="30dp"
                 android:textColor="@color/white"
+                android:textSize="30dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView2"
                 app:layout_constraintEnd_toEndOf="@+id/imageView"
                 app:layout_constraintHorizontal_bias="0.417"
                 app:layout_constraintStart_toStartOf="@+id/imageView"
@@ -55,41 +59,46 @@
                 android:id="@+id/textView2"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="252dp"
+                android:layout_marginBottom="48dp"
                 android:fontFamily="sans-serif-condensed"
                 android:text="Your All Asissten for Save Your money and Goal"
                 android:textColor="@color/black"
+
+                app:layout_constraintBottom_toTopOf="@+id/btnSignIN"
                 app:layout_constraintEnd_toEndOf="@+id/textView"
-                app:layout_constraintHorizontal_bias="0.359"
-                app:layout_constraintStart_toStartOf="@+id/textView"
-                app:layout_constraintTop_toBottomOf="@+id/textView" />
+                app:layout_constraintHorizontal_bias="0.546"
+                app:layout_constraintStart_toStartOf="@+id/textView" />
 
             <Button
                 android:id="@+id/btnSignIN"
-                android:layout_width="345dp"
+                android:layout_width="300dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="44dp"
                 android:backgroundTint="#2d6ab5"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
                 android:text="Sign In"
+                android:textColor="@color/white"
                 app:layout_constraintEnd_toEndOf="@+id/textView2"
-                app:layout_constraintHorizontal_bias="0.638"
+                app:layout_constraintHorizontal_bias="0.53"
                 app:layout_constraintStart_toStartOf="@+id/textView2"
-                app:layout_constraintTop_toBottomOf="@+id/textView2" />
+                tools:layout_editor_absoluteY="575dp" />
 
             <Button
-                android:id="@+id/button2"
-                android:layout_width="345dp"
+                android:id="@+id/btnCreatAcount"
+                android:layout_width="300dp"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
                 android:backgroundTint="@color/white"
-                android:textColor="#2d6ab5"
                 android:text="Create Account"
+                android:textColor="#2d6ab5"
+                app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="@+id/btnSignIN"
                 app:layout_constraintHorizontal_bias="0.0"
                 app:layout_constraintStart_toStartOf="@+id/btnSignIN"
                 app:layout_constraintTop_toBottomOf="@+id/btnSignIN"
+                app:layout_constraintVertical_bias="0.217"
                 app:strokeColor="#2d6ab5"
                 app:strokeWidth="2dp" />
-        </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

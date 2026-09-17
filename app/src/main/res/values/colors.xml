@@ -4,4 +4,6 @@
     <color name="white">#FFFFFFFF</color>
     <color name="blue">#2d6ab5</color>
     <color name="image_blue">#4285F4</color>
+    <color name="red">#eb4034</color>
+    <string name="save_money">Saving Money</string>
 </resources>

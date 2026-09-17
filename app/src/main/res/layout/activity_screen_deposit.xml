@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".View.ViewPgae.ScreenDepositActivity">
+
+
+
+    <View
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="@color/blue"/>
+    <ImageView
+        android:id="@+id/back_from_deposit"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:tint="@color/white"
+        android:layout_marginTop="25dp"
+        android:layout_marginStart="10dp"
+        android:src="@drawable/outline_arrow_back_24"/>
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="100dp"
+            android:layout_marginTop="180dp">
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/card_view_deposit"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txtChange"
+                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp">
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/txtExchange_money"
+                        android:layout_width="match_parent"
+                        android:hint="ជ្រើសរើសគណនី"
+                        android:text="Saving Money : 0.00 KHR"
+                        android:focusable="false"
+                        android:layout_height="wrap_content"
+                        android:drawableEnd="@drawable/outline_arrow_drop_down_24"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_height="wrap_content">
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="60dp">
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/txtNumber"
+                            android:layout_width="280dp"
+                            android:hint="លេខគណនីរបស់អ្នក"
+                            android:layout_height="wrap_content" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="50dp"
+                        app:cardCornerRadius="10dp"
+                        android:elevation="20dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_gravity="center"
+                        android:layout_height="50dp">
+                        <ImageView
+                            android:id="@+id/btnScanner"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/scan_qr"/>
+                    </androidx.cardview.widget.CardView>
+
+
+                </LinearLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txtMoney"
+                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp">
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/txtAmount"
+                        android:layout_width="match_parent"
+                        android:hint="ចំនួនទឹកប្រាក់"
+                        android:layout_height="wrap_content"
+                        android:drawableEnd="@drawable/baseline_attach_money_24"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnAgree"
+                    android:layout_marginTop="350dp"
+                    android:gravity="center"
+                    android:backgroundTint="@color/blue"
+                    android:layout_width="match_parent"
+                    android:textColor="@color/white"
+                    android:layout_height="100dp"
+                    android:text="យល់ព្រម"/>
+
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+</RelativeLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="100dp"
+    android:viewportWidth="140"
+    android:viewportHeight="100">
+
+    <!-- Back Card (Yellow/Orange tilted card) -->
+    <group
+        android:pivotX="50"
+        android:pivotY="50"
+        android:rotation="-14">
+        <!-- Orange card body -->
+        <path
+            android:fillColor="#E67E22"
+            android:pathData="M 20,15 L 100,15 C 105.5,15 110,19.5 110,25 L 110,70 C 110,75.5 105.5,80 100,80 L 20,80 C 14.5,80 10,75.5 10,70 L 10,25 C 10,19.5 14.5,15 20,15 Z" />
+        <!-- Chip cutout -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 30,25 L 50,25 C 52.2,25 54,26.8 54,29 L 54,37 C 54,39.2 52.2,41 50,41 L 30,41 C 27.8,41 26,39.2 26,37 L 26,29 C 26,26.8 27.8,25 30,25 Z" />
+    </group>
+
+    <!-- Front Card (Blue card with black stripe and Mastercard circles) -->
+    <group>
+        <!-- Blue card body -->
+        <path
+            android:fillColor="#2980B9"
+            android:pathData="M 28,32 L 122,32 C 127.5,32 132,36.5 132,42 L 132,88 C 132,93.5 127.5,98 122,98 L 28,98 C 22.5,98 18,93.5 18,88 L 18,42 C 18,36.5 22.5,32 28,32 Z" />
+        <!-- Black magnetic stripe -->
+        <path
+            android:fillColor="#2C3E50"
+            android:pathData="M 18,44 L 132,44 L 132,56 L 18,56 Z" />
+        <!-- Orange Circle (Mastercard) -->
+        <path
+            android:fillColor="#F39C12"
+            android:pathData="M 94,76 C 94,81.523 89.523,86 84,86 C 78.477,86 74,81.523 74,76 C 74,70.477 78.477,66 84,66 C 89.523,66 94,70.477 94,76 Z" />
+        <!-- Red Circle (Mastercard) -->
+        <path
+            android:fillColor="#C0392B"
+            android:pathData="M 112,76 C 112,81.523 107.523,86 102,86 C 96.477,86 92,81.523 92,76 C 92,70.477 96.477,66 102,66 C 107.523,66 112,70.477 112,76 Z" />
+    </group>
+</vector>
