@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_scanner_gradient"
-    tools:context=".View.ViewPgae.ScannerActivity">
+    tools:context=".View.UI.ScannerActivity">
 
     <!-- Live Camera Viewfinder -->
     <androidx.camera.view.PreviewView

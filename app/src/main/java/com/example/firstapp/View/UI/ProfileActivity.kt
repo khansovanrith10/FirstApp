@@ -1,4 +1,4 @@
-package com.example.firstapp.View.ViewPgae
+package com.example.firstapp.View.UI
 
 import android.content.Intent
 import android.content.SharedPreferences
@@ -9,7 +9,6 @@ import androidx.appcompat.app.AppCompatActivity
 import com.example.firstapp.Adapter.ProfileListAdapter
 import com.example.firstapp.Data.ProfileListData
 import com.example.firstapp.R
-import com.example.firstapp.View.SignInActivity
 import com.example.firstapp.databinding.ActivityProfileBinding
 
 class ProfileActivity : AppCompatActivity() {

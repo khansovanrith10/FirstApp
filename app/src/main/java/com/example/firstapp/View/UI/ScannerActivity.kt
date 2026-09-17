@@ -1,4 +1,4 @@
-package com.example.firstapp.View.ViewPgae
+package com.example.firstapp.View.UI
 
 import android.Manifest
 import android.content.Intent

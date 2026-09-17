@@ -12,10 +12,6 @@ cardview = "1.0.0"
 spinkit = "1.4.0"
 gridlayout = "1.1.0"
 recyclerview = "1.4.0"
-firebaseBom = "33.10.0"
-firebaseCrashlytics = "20.1.1"
-googleGmsGoogleServices = "4.5.0"
-googleFirebaseCrashlytics = "3.0.8"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -31,14 +27,5 @@ android-spinkit = { group = "com.github.ybq", name = "Android-SpinKit", version.
 androidx-gridlayout = { group = "androidx.gridlayout", name = "gridlayout", version.ref = "gridlayout" }
 androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
 
-firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
-firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
-firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
-firebase-database = { group = "com.google.firebase", name = "firebase-database" }
-firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
-firebase-crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics" }
-
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" }
-google-firebase-crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "googleFirebaseCrashlytics" }

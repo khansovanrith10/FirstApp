@@ -1,4 +1,4 @@
-package com.example.firstapp.View
+package com.example.firstapp.View.UI
 
 import android.content.Intent
 import android.content.SharedPreferences
@@ -12,7 +12,6 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.example.firstapp.Data.LoginRequest
 import com.example.firstapp.Service.ResponseInstance
-import com.example.firstapp.View.ViewPgae.BanlaceActivity
 import com.example.firstapp.databinding.ActivitySingInBinding
 import kotlinx.coroutines.launch
 

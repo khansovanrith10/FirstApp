@@ -1,16 +1,14 @@
-package com.example.firstapp.View.ViewPgae
+package com.example.firstapp.View.UI
 
 import android.content.Intent
 import android.content.SharedPreferences
 import android.graphics.Color
 import android.os.Bundle
 import android.util.Log
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.example.firstapp.Service.ResponseInstance
-import com.example.firstapp.View.SignInActivity
 import com.example.firstapp.databinding.ActivityBanlaceBinding
 import com.github.mikephil.charting.data.PieData
 import com.github.mikephil.charting.data.PieDataSet
