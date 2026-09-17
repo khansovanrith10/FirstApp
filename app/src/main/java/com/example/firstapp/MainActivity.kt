@@ -4,9 +4,9 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import com.example.firstapp.View.UI.CreateActivity
-import com.example.firstapp.View.UI.LoadingActivity
-import com.example.firstapp.View.UI.SignInActivity
+import com.example.firstapp.ui.activity.CreateActivity
+import com.example.firstapp.ui.activity.LoadingActivity
+import com.example.firstapp.ui.activity.SignInActivity
 import com.example.firstapp.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {

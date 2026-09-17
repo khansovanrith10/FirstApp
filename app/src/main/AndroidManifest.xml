@@ -33,11 +33,11 @@
             android:resource="@array/preloaded_fonts" />
 
         <activity
-            android:name=".View.UI.SignInActivity"
+            android:name=".ui.activity.SignInActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.SplashPageActivity"
+            android:name=".ui.activity.SplashPageActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -47,35 +47,35 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".View.UI.LoadingActivity"
+            android:name=".ui.activity.LoadingActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.OtpPageActivity"
+            android:name=".ui.activity.OtpPageActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.MenuActivity"
+            android:name=".ui.activity.MenuActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.BanlaceActivity"
+            android:name=".ui.activity.BanlaceActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.ScreenDepositActivity"
+            android:name=".ui.activity.ScreenDepositActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.NotificationActivity"
+            android:name=".ui.activity.NotificationActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.ScannerActivity"
+            android:name=".ui.activity.ScannerActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.OwnQrCodeActivity"
+            android:name=".ui.activity.OwnQrCodeActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
@@ -90,23 +90,23 @@
         </provider>
 
         <activity
-            android:name=".View.UI.CreateActivity"
+            android:name=".ui.activity.CreateActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.TransferMoneyActivity"
+            android:name=".ui.activity.TransferMoneyActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.CardActivity"
+            android:name=".ui.activity.CardActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.SetAmountActivity"
+            android:name=".ui.activity.SetAmountActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".View.UI.ProfileActivity"
+            android:name=".ui.activity.ProfileActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>
